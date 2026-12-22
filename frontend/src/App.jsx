@@ -1,10 +1,11 @@
-import { useState } from "react";
+import React from 'react';
 import "./App.css";
+import HomePage from "./landing_page/home/HomePage";
 
 function App() {
   return (
     <>
-      <h1>HELLO</h1>
+      <HomePage />
     </>
   );
 }
